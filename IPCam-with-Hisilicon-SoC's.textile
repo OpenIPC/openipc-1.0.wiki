@@ -17,6 +17,7 @@ h3. Производители железа
 h3. Торговые марки
 
 * "Dahua":/ | прошивки |
+* "Escam":/ | прошивки |
 * "Foscam":http://foscam.us | прошивки |
 * "Haiwvision":/ | прошивки | Geek: "1":https://yadi.sk/d/G3EUYAH23SR4o6 |
 * "Hikvision":/ | прошивки |
