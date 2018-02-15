@@ -9,10 +9,13 @@ h3. Производители железа
 h3. Торговые марки
 
 * "Dahua":/ | прошивки |
+* "Foscam":http://foscam.us | прошивки |
+* "Haiwvision":/ | прошивки | Geek: "1":https://yadi.sk/d/G3EUYAH23SR4o6 |
 * "Hikvision":/ | прошивки |
 * "NVSIP":http://www.nvsip.com/en/login.shtml | прошивки |
-* "RVI":/ | прошивки |
-** "O`ZERO":/ | прошивки |
+* "RVI":http://rvi-cctv.ru/ | прошивки |
+** "O`ZERO":http://ozero-cctv.com/ | "прошивки":http://ozero-cctv.com/download/proshivki/ | "инструкции":http://ozero-cctv.com/download/instruktsii-po-oborudovaniyu/ |
+* "Xiaomi":/ | прошивки |
 * "Xiong Mai tech [XM]":http://www.xiongmaitech.com/en/ | прошивки |
 
 
