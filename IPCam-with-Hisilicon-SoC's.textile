@@ -9,8 +9,9 @@ h3. Краткие и простые правила
 
 h3. Производители железа
 
+* "HEROSPEED":http://www.herospeed.net/en/index.php?m=content&c=index&a=lists&catid=11
+* "NVSIP":http://www.nvsip.com/en/login.shtml
 * "Xiong Mai tech [XM]":http://www.xiongmaitech.com/en/
-* "NVSIP":http://www.nvsip.com/en/login.shtml 
 
 ---
 
